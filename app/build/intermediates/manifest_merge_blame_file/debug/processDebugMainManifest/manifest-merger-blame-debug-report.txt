@@ -1,0 +1,423 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.morphic.habittracker"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <!-- Strict local-first privacy: android.permission.INTERNET is intentionally omitted. -->
+12    <!-- Inexact alarms only: SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM are intentionally omitted. -->
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:7:5-81
+13-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+14-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:8:5-77
+14-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:8:22-74
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:9:5-77
+15-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:9:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+16-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:10:5-89
+16-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:10:22-86
+17    <uses-permission android:name="android.permission.WAKE_LOCK" />
+17-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:23:5-68
+17-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:23:22-65
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:24:5-79
+18-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:24:22-76
+19
+20    <permission
+20-->[androidx.core:core:1.18.0] /home/atharvac/.gradle/caches/9.6.0/transforms/33760f2e63a6de04dc7536fa0dcdd011/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+21        android:name="com.morphic.habittracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.18.0] /home/atharvac/.gradle/caches/9.6.0/transforms/33760f2e63a6de04dc7536fa0dcdd011/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.18.0] /home/atharvac/.gradle/caches/9.6.0/transforms/33760f2e63a6de04dc7536fa0dcdd011/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.morphic.habittracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.18.0] /home/atharvac/.gradle/caches/9.6.0/transforms/33760f2e63a6de04dc7536fa0dcdd011/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.18.0] /home/atharvac/.gradle/caches/9.6.0/transforms/33760f2e63a6de04dc7536fa0dcdd011/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:12:5-70:19
+27        android:name="com.morphic.habittracker.MorphicApplication"
+27-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:13:9-43
+28        android:allowBackup="true"
+28-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:14:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.18.0] /home/atharvac/.gradle/caches/9.6.0/transforms/33760f2e63a6de04dc7536fa0dcdd011/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+30        android:dataExtractionRules="@xml/data_extraction_rules"
+30-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:15:9-65
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+32-->INJECTED
+33        android:fullBackupContent="@xml/backup_rules"
+33-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:16:9-54
+34        android:label="@string/app_name"
+34-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:17:9-41
+35        android:supportsRtl="true"
+35-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:18:9-35
+36        android:theme="@style/Theme.Morphic" >
+36-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:19:9-45
+37        <activity
+37-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:21:9-29:20
+38            android:name="com.morphic.habittracker.MainActivity"
+38-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:22:13-41
+39            android:exported="true"
+39-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:23:13-36
+40            android:windowSoftInputMode="adjustResize" >
+40-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:24:13-55
+41            <intent-filter>
+41-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:25:13-28:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:26:17-69
+42-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:26:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:27:17-77
+44-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:27:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <receiver
+48-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:31:9-33:40
+49            android:name="com.morphic.habittracker.notifications.ReminderReceiver"
+49-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:32:13-59
+50            android:exported="false" />
+50-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:33:13-37
+51        <receiver
+51-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:35:9-37:40
+52            android:name="com.morphic.habittracker.notifications.ReminderActionReceiver"
+52-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:36:13-65
+53            android:exported="false" />
+53-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:37:13-37
+54        <receiver
+54-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:39:9-48:20
+55            android:name="com.morphic.habittracker.notifications.BootAndTimeChangeReceiver"
+55-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:40:13-68
+56            android:exported="true" >
+56-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:41:13-36
+57            <intent-filter>
+57-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:42:13-47:29
+58                <action android:name="android.intent.action.BOOT_COMPLETED" />
+58-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:43:17-79
+58-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:43:25-76
+59                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+59-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:44:17-81
+59-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:44:25-78
+60                <action android:name="android.intent.action.TIME_SET" />
+60-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:45:17-73
+60-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:45:25-70
+61                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+61-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:46:17-84
+61-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:46:25-81
+62            </intent-filter>
+63        </receiver>
+64
+65        <service
+65-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:50:9-57:19
+66            android:name="com.morphic.habittracker.timer.StudyTimerService"
+66-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:51:13-52
+67            android:exported="false"
+67-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:52:13-37
+68            android:foregroundServiceType="specialUse" >
+68-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:53:13-55
+69            <property
+69-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:54:13-56:94
+70                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+70-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:55:17-76
+71                android:value="Ongoing user-initiated study stopwatch and countdown timer" />
+71-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:56:17-91
+72        </service>
+73
+74        <!-- Disable default WorkManager initializer so HiltWorkerFactory is used -->
+75        <provider
+75-->INJECTED
+76            android:name="androidx.startup.InitializationProvider"
+76-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:61:13-67
+77            android:authorities="com.morphic.habittracker.androidx-startup"
+77-->INJECTED
+78            android:exported="false" >
+78-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:63:13-37
+79            <meta-data
+79-->[androidx.emoji2:emoji2:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/3bde2ef476260e644c1f489f3a811b51/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+80-->[androidx.emoji2:emoji2:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/3bde2ef476260e644c1f489f3a811b51/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+81                android:value="androidx.startup" />
+81-->[androidx.emoji2:emoji2:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/3bde2ef476260e644c1f489f3a811b51/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.lifecycle:lifecycle-process:2.11.0] /home/atharvac/.gradle/caches/9.6.0/transforms/10a398d9c23e9ed7c251ae418fedd7b1/transformed/lifecycle-process-2.11.0/AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+83-->[androidx.lifecycle:lifecycle-process:2.11.0] /home/atharvac/.gradle/caches/9.6.0/transforms/10a398d9c23e9ed7c251ae418fedd7b1/transformed/lifecycle-process-2.11.0/AndroidManifest.xml:30:17-78
+84                android:value="androidx.startup" />
+84-->[androidx.lifecycle:lifecycle-process:2.11.0] /home/atharvac/.gradle/caches/9.6.0/transforms/10a398d9c23e9ed7c251ae418fedd7b1/transformed/lifecycle-process-2.11.0/AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+86                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+87                android:value="androidx.startup" />
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+88        </provider>
+89
+90        <activity
+90-->[androidx.compose.ui:ui-test-manifest:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/2ef5d1b92a1e8ae9b8c16e07b29dfc21/transformed/ui-test-manifest-1.11.2/AndroidManifest.xml:23:9-26:79
+91            android:name="androidx.activity.ComponentActivity"
+91-->[androidx.compose.ui:ui-test-manifest:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/2ef5d1b92a1e8ae9b8c16e07b29dfc21/transformed/ui-test-manifest-1.11.2/AndroidManifest.xml:24:13-63
+92            android:exported="true"
+92-->[androidx.compose.ui:ui-test-manifest:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/2ef5d1b92a1e8ae9b8c16e07b29dfc21/transformed/ui-test-manifest-1.11.2/AndroidManifest.xml:25:13-36
+93            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+93-->[androidx.compose.ui:ui-test-manifest:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/2ef5d1b92a1e8ae9b8c16e07b29dfc21/transformed/ui-test-manifest-1.11.2/AndroidManifest.xml:26:13-76
+94        <activity
+94-->[androidx.compose.ui:ui-tooling-android:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/6cb0cb35e6ab37159d03170b713270d4/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+95            android:name="androidx.compose.ui.tooling.PreviewActivity"
+95-->[androidx.compose.ui:ui-tooling-android:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/6cb0cb35e6ab37159d03170b713270d4/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+96            android:exported="true" />
+96-->[androidx.compose.ui:ui-tooling-android:1.11.2] /home/atharvac/.gradle/caches/9.6.0/transforms/6cb0cb35e6ab37159d03170b713270d4/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+97
+98        <service
+98-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:39:9-45:35
+99            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+99-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:40:13-88
+100            android:directBootAware="false"
+100-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:41:13-44
+101            android:enabled="@bool/enable_system_alarm_service_default"
+101-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:42:13-72
+102            android:exported="false" />
+102-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:43:13-37
+103        <service
+103-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:46:9-52:35
+104            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+104-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:47:13-84
+105            android:directBootAware="false"
+105-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:48:13-44
+106            android:enabled="@bool/enable_system_job_service_default"
+106-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:49:13-70
+107            android:exported="true"
+107-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:50:13-36
+108            android:permission="android.permission.BIND_JOB_SERVICE" />
+108-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:51:13-69
+109        <service
+109-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:53:9-59:35
+110            android:name="androidx.work.impl.foreground.SystemForegroundService"
+110-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:54:13-81
+111            android:directBootAware="false"
+111-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:55:13-44
+112            android:enabled="@bool/enable_system_foreground_service_default"
+112-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:56:13-77
+113            android:exported="false" />
+113-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:57:13-37
+114
+115        <receiver
+115-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:61:9-66:35
+116            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+116-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:62:13-88
+117            android:directBootAware="false"
+117-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:63:13-44
+118            android:enabled="true"
+118-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:64:13-35
+119            android:exported="false" />
+119-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:65:13-37
+120        <receiver
+120-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:67:9-77:20
+121            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+121-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:68:13-106
+122            android:directBootAware="false"
+122-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:69:13-44
+123            android:enabled="false"
+123-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:70:13-36
+124            android:exported="false" >
+124-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:71:13-37
+125            <intent-filter>
+125-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:73:13-76:29
+126                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+126-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:74:17-87
+126-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:74:25-84
+127                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+127-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:75:17-90
+127-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:75:25-87
+128            </intent-filter>
+129        </receiver>
+130        <receiver
+130-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:78:9-88:20
+131            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+131-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:79:13-104
+132            android:directBootAware="false"
+132-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:80:13-44
+133            android:enabled="false"
+133-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:81:13-36
+134            android:exported="false" >
+134-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:82:13-37
+135            <intent-filter>
+135-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:84:13-87:29
+136                <action android:name="android.intent.action.BATTERY_OKAY" />
+136-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:85:17-77
+136-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:85:25-74
+137                <action android:name="android.intent.action.BATTERY_LOW" />
+137-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:86:17-76
+137-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:86:25-73
+138            </intent-filter>
+139        </receiver>
+140        <receiver
+140-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:89:9-99:20
+141            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+141-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:90:13-104
+142            android:directBootAware="false"
+142-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:91:13-44
+143            android:enabled="false"
+143-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:92:13-36
+144            android:exported="false" >
+144-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:93:13-37
+145            <intent-filter>
+145-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:95:13-98:29
+146                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+146-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:96:17-83
+146-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:96:25-80
+147                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+147-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:97:17-82
+147-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:97:25-79
+148            </intent-filter>
+149        </receiver>
+150        <receiver
+150-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:100:9-109:20
+151            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+151-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:101:13-103
+152            android:directBootAware="false"
+152-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:102:13-44
+153            android:enabled="false"
+153-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:103:13-36
+154            android:exported="false" >
+154-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:104:13-37
+155            <intent-filter>
+155-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:106:13-108:29
+156                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+156-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:107:17-79
+156-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:107:25-76
+157            </intent-filter>
+158        </receiver>
+159        <receiver
+159-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:110:9-121:20
+160            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+160-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:111:13-88
+161            android:directBootAware="false"
+161-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:112:13-44
+162            android:enabled="false"
+162-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:113:13-36
+163            android:exported="false" >
+163-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:114:13-37
+164            <intent-filter>
+164-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:116:13-120:29
+165                <action android:name="android.intent.action.BOOT_COMPLETED" />
+165-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:43:17-79
+165-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:43:25-76
+166                <action android:name="android.intent.action.TIME_SET" />
+166-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:45:17-73
+166-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:45:25-70
+167                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+167-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:44:17-81
+167-->/home/atharvac/Projects/gdg/app/src/main/AndroidManifest.xml:44:25-78
+168            </intent-filter>
+169        </receiver>
+170        <receiver
+170-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:122:9-131:20
+171            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+171-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:123:13-99
+172            android:directBootAware="false"
+172-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:124:13-44
+173            android:enabled="@bool/enable_system_alarm_service_default"
+173-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:125:13-72
+174            android:exported="false" >
+174-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:126:13-37
+175            <intent-filter>
+175-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:128:13-130:29
+176                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+176-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:129:17-98
+176-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:129:25-95
+177            </intent-filter>
+178        </receiver>
+179        <receiver
+179-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:132:9-142:20
+180            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+180-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:133:13-78
+181            android:directBootAware="false"
+181-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:134:13-44
+182            android:enabled="true"
+182-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:135:13-35
+183            android:exported="true"
+183-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:136:13-36
+184            android:permission="android.permission.DUMP" >
+184-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:137:13-57
+185            <intent-filter>
+185-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:139:13-141:29
+186                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+186-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:140:17-88
+186-->[androidx.work:work-runtime:2.10.1] /home/atharvac/.gradle/caches/9.6.0/transforms/7151decd7389d628251021f57f46d38f/transformed/work-runtime-2.10.1/AndroidManifest.xml:140:25-85
+187            </intent-filter>
+188        </receiver>
+189
+190        <uses-library
+190-->[androidx.window:window:1.5.0] /home/atharvac/.gradle/caches/9.6.0/transforms/8d3e2bd6dc2b6a080d4dfd0eee8e5f18/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+191            android:name="androidx.window.extensions"
+191-->[androidx.window:window:1.5.0] /home/atharvac/.gradle/caches/9.6.0/transforms/8d3e2bd6dc2b6a080d4dfd0eee8e5f18/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+192            android:required="false" />
+192-->[androidx.window:window:1.5.0] /home/atharvac/.gradle/caches/9.6.0/transforms/8d3e2bd6dc2b6a080d4dfd0eee8e5f18/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+193        <uses-library
+193-->[androidx.window:window:1.5.0] /home/atharvac/.gradle/caches/9.6.0/transforms/8d3e2bd6dc2b6a080d4dfd0eee8e5f18/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+194            android:name="androidx.window.sidecar"
+194-->[androidx.window:window:1.5.0] /home/atharvac/.gradle/caches/9.6.0/transforms/8d3e2bd6dc2b6a080d4dfd0eee8e5f18/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+195            android:required="false" />
+195-->[androidx.window:window:1.5.0] /home/atharvac/.gradle/caches/9.6.0/transforms/8d3e2bd6dc2b6a080d4dfd0eee8e5f18/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+196
+197        <service
+197-->[androidx.room:room-runtime-android:2.8.4] /home/atharvac/.gradle/caches/9.6.0/transforms/e11804537a87c5bab7899fbd24abfd09/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+198            android:name="androidx.room.MultiInstanceInvalidationService"
+198-->[androidx.room:room-runtime-android:2.8.4] /home/atharvac/.gradle/caches/9.6.0/transforms/e11804537a87c5bab7899fbd24abfd09/transformed/room-runtime/AndroidManifest.xml:25:13-74
+199            android:directBootAware="true"
+199-->[androidx.room:room-runtime-android:2.8.4] /home/atharvac/.gradle/caches/9.6.0/transforms/e11804537a87c5bab7899fbd24abfd09/transformed/room-runtime/AndroidManifest.xml:26:13-43
+200            android:exported="false" />
+200-->[androidx.room:room-runtime-android:2.8.4] /home/atharvac/.gradle/caches/9.6.0/transforms/e11804537a87c5bab7899fbd24abfd09/transformed/room-runtime/AndroidManifest.xml:27:13-37
+201
+202        <receiver
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+203            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+204            android:directBootAware="false"
+204-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+205            android:enabled="true"
+205-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+206            android:exported="true"
+206-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+207            android:permission="android.permission.DUMP" >
+207-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+208            <intent-filter>
+208-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+209                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+209-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+209-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+210            </intent-filter>
+211            <intent-filter>
+211-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+212                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+212-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+212-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+213            </intent-filter>
+214            <intent-filter>
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+215                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+216            </intent-filter>
+217            <intent-filter>
+217-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+218                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/atharvac/.gradle/caches/9.6.0/transforms/9b8284e7226f60f74826a4f102e3db0a/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+219            </intent-filter>
+220        </receiver>
+221    </application>
+222
+223</manifest>

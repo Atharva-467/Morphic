@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.timer.StudyTimerManagerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:56.065Z" hostname="mera-computer" time="0.01">
+  <properties/>
+  <testcase name="short session rounds up to at least one minute when finished" classname="com.morphic.habittracker.timer.StudyTimerManagerTest" time="0.008"/>
+  <testcase name="countdown and stopwatch compute elapsed time deterministically across pause and resume" classname="com.morphic.habittracker.timer.StudyTimerManagerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

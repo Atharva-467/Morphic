@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.4.1" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="35"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="25"
+            column="9"
+            startOffset="637"
+            endLine="25"
+            endColumn="23"
+            endOffset="651"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.6.0 is available: 9.9.3">
+        <fix-replace
+            description="Update to 9.9.3"
+            oldString="9.6.0"
+            replacement="9.9.3"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.4.1 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            oldString="9.4.1"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.hilt:hilt-compiler than 1.2.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="6"
+            column="11"
+            startOffset="83"
+            endLine="6"
+            endColumn="18"
+            endOffset="90"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.hilt:hilt-navigation-compose than 1.2.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="6"
+            column="11"
+            startOffset="83"
+            endLine="6"
+            endColumn="18"
+            endOffset="90"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.hilt:hilt-work than 1.2.0 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="6"
+            column="11"
+            startOffset="83"
+            endLine="6"
+            endColumn="18"
+            endOffset="90"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.16.0 is available: 1.19.1">
+        <fix-replace
+            description="Change to 1.19.1"
+            family="Update versions"
+            oldString="1.16.0"
+            replacement="1.19.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="7"
+            column="11"
+            startOffset="101"
+            endLine="7"
+            endColumn="19"
+            endOffset="109"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="122"
+            endLine="8"
+            endColumn="21"
+            endOffset="130"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="122"
+            endLine="8"
+            endColumn="21"
+            endOffset="130"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="122"
+            endLine="8"
+            endColumn="21"
+            endOffset="130"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2026.02.01 is available: 2026.11.01">
+        <fix-replace
+            description="Change to 2026.11.01"
+            family="Update versions"
+            oldString="2026.02.01"
+            replacement="2026.11.01"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="10"
+            column="14"
+            startOffset="171"
+            endLine="10"
+            endColumn="26"
+            endOffset="183"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose.material3:material3 than 1.4.0 is available: 1.5.0">
+        <fix-replace
+            description="Change to 1.5.0"
+            family="Update versions"
+            oldString="1.4.0"
+            replacement="1.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="11"
+            column="13"
+            startOffset="196"
+            endLine="11"
+            endColumn="20"
+            endOffset="203"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-compiler than 2.8.4 is available: 2.8.5">
+        <fix-replace
+            description="Change to 2.8.5"
+            family="Update versions"
+            oldString="2.8.4"
+            replacement="2.8.5"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="13"
+            column="8"
+            startOffset="240"
+            endLine="13"
+            endColumn="15"
+            endOffset="247"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-ktx than 2.8.4 is available: 2.8.5">
+        <fix-replace
+            description="Change to 2.8.5"
+            family="Update versions"
+            oldString="2.8.4"
+            replacement="2.8.5"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="13"
+            column="8"
+            startOffset="240"
+            endLine="13"
+            endColumn="15"
+            endOffset="247"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-runtime than 2.8.4 is available: 2.8.5">
+        <fix-replace
+            description="Change to 2.8.5"
+            family="Update versions"
+            oldString="2.8.4"
+            replacement="2.8.5"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="13"
+            column="8"
+            startOffset="240"
+            endLine="13"
+            endColumn="15"
+            endOffset="247"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-testing than 2.8.4 is available: 2.8.5">
+        <fix-replace
+            description="Change to 2.8.5"
+            family="Update versions"
+            oldString="2.8.4"
+            replacement="2.8.5"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="13"
+            column="8"
+            startOffset="240"
+            endLine="13"
+            endColumn="15"
+            endOffset="247"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.datastore:datastore-preferences than 1.1.7 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.1.7"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="14"
+            column="13"
+            startOffset="260"
+            endLine="14"
+            endColumn="20"
+            endOffset="267"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.work:work-runtime-ktx than 2.10.1 is available: 2.12.0">
+        <fix-replace
+            description="Change to 2.12.0"
+            family="Update versions"
+            oldString="2.10.1"
+            replacement="2.12.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="15"
+            column="8"
+            startOffset="275"
+            endLine="15"
+            endColumn="16"
+            endOffset="283"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.2.1"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="21"
+            column="19"
+            startOffset="405"
+            endLine="21"
+            endColumn="26"
+            endOffset="412"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.6.1"
+            replacement="3.7.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="22"
+            column="12"
+            startOffset="424"
+            endLine="22"
+            endColumn="19"
+            endOffset="431"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.4.21">
+        <fix-replace
+            description="Change to 2.4.21"
+            family="Update versions"
+            oldString="2.2.10"
+            replacement="2.4.21"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.serialization than 2.2.10 is available: 2.4.21">
+        <fix-replace
+            description="Change to 2.4.21"
+            family="Update versions"
+            oldString="2.2.10"
+            replacement="2.4.21"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.google.dagger.hilt.android than 2.59.2 is available: 2.60.1">
+        <fix-replace
+            description="Change to 2.60.1"
+            family="Update versions"
+            oldString="2.59.2"
+            replacement="2.60.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="5"
+            column="8"
+            startOffset="64"
+            endLine="5"
+            endColumn="16"
+            endOffset="72"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.google.dagger:hilt-android than 2.59.2 is available: 2.60.1">
+        <fix-replace
+            description="Change to 2.60.1"
+            family="Update versions"
+            oldString="2.59.2"
+            replacement="2.60.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="5"
+            column="8"
+            startOffset="64"
+            endLine="5"
+            endColumn="16"
+            endOffset="72"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.google.dagger:hilt-compiler than 2.59.2 is available: 2.60.1">
+        <fix-replace
+            description="Change to 2.60.1"
+            family="Update versions"
+            oldString="2.59.2"
+            replacement="2.60.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="5"
+            column="8"
+            startOffset="64"
+            endLine="5"
+            endColumn="16"
+            endOffset="72"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.10.2 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.10.2"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="16"
+            column="14"
+            startOffset="297"
+            endLine="16"
+            endColumn="22"
+            endOffset="305"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.10.2 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.10.2"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="16"
+            column="14"
+            startOffset="297"
+            endLine="16"
+            endColumn="22"
+            endOffset="305"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-serialization-json than 1.8.1 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.8.1"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="17"
+            column="24"
+            startOffset="329"
+            endLine="17"
+            endColumn="31"
+            endOffset="336"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.patrykandpatrick.vico:compose-m3 than 2.1.3 is available: 3.3.1">
+        <fix-replace
+            description="Change to 3.3.1"
+            family="Update versions"
+            oldString="2.1.3"
+            replacement="3.3.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="18"
+            column="8"
+            startOffset="344"
+            endLine="18"
+            endColumn="15"
+            endOffset="351"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of app.cash.turbine:turbine than 1.2.0 is available: 1.2.1">
+        <fix-replace
+            description="Change to 1.2.1"
+            family="Update versions"
+            oldString="1.2.0"
+            replacement="1.2.1"
+            priority="0"/>
+        <location
+            file="$HOME/Projects/gdg/gradle/libs.versions.toml"
+            line="20"
+            column="11"
+            startOffset="379"
+            endLine="20"
+            endColumn="18"
+            endOffset="386"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; `SDK_INT` is always >= 26">
+        <fix-data conditional="true"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+            line="143"
+            column="13"
+            startOffset="5775"
+            endLine="143"
+            endColumn="59"
+            endOffset="5821"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="android.net.Uri.parse(&quot;package:${context.packageName}&quot;)"
+            replacement="&quot;package:${context.packageName}&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+                startOffset="6111"
+                endOffset="6166"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+            line="148"
+            column="20"
+            startOffset="6111"
+            endLine="148"
+            endColumn="75"
+            endOffset="6166"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="android.net.Uri.parse(&quot;package:${context.packageName}&quot;)"
+            replacement="&quot;package:${context.packageName}&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+                startOffset="6111"
+                endOffset="6166"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+            line="148"
+            column="20"
+            startOffset="6111"
+            endLine="148"
+            endColumn="75"
+            endOffset="6166"/>
+    </incident>
+
+</incidents>

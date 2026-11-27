@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.settings.SettingsViewModel

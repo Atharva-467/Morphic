@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.data.datastore.SettingsDataStoreTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:55.899Z" hostname="mera-computer" time="0.14">
+  <properties/>
+  <testcase name="updatesPersistAndClampDayRolloverHour" classname="com.morphic.habittracker.data.datastore.SettingsDataStoreTest" time="0.134"/>
+  <testcase name="defaultSettingsMatchSpecification" classname="com.morphic.habittracker.data.datastore.SettingsDataStoreTest" time="0.003"/>
+  <testcase name="updateSettingsOverwritesAllFieldsAtomically" classname="com.morphic.habittracker.data.datastore.SettingsDataStoreTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

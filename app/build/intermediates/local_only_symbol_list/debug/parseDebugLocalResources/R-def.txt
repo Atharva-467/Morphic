@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_notification_morphic
+string app_name
+string nav_settings
+string nav_stats
+string nav_today
+style Theme.Morphic
+xml backup_rules
+xml data_extraction_rules

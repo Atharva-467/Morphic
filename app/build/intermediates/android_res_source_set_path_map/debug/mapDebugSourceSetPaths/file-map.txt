@@ -1,0 +1,8 @@
+com.morphic.habittracker.app-pngs-0 /home/atharvac/Projects/gdg/app/build/generated/res/pngs/debug
+com.morphic.habittracker.app-updated_navigation_xml-1 /home/atharvac/Projects/gdg/app/build/generated/updated_navigation_xml/debug
+com.morphic.habittracker.app-packageDebugResources-2 /home/atharvac/Projects/gdg/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.morphic.habittracker.app-packageDebugResources-3 /home/atharvac/Projects/gdg/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.morphic.habittracker.app-debug-4 /home/atharvac/Projects/gdg/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.morphic.habittracker.app-debug-5 /home/atharvac/Projects/gdg/app/src/debug/res
+com.morphic.habittracker.app-main-6 /home/atharvac/Projects/gdg/app/src/main/res
+gradleHome-0 /home/atharvac/.gradle

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.domain.usecase.BuildStatsAndTodayUseCaseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:56.045Z" hostname="mera-computer" time="0.01">
+  <properties/>
+  <testcase name="getTodayHabits respects rolloverHour 03_59 vs 04_00" classname="com.morphic.habittracker.domain.usecase.BuildStatsAndTodayUseCaseTest" time="0.004"/>
+  <testcase name="buildOverviewStats aggregates study minutes, bars, trends, and habit filters" classname="com.morphic.habittracker.domain.usecase.BuildStatsAndTodayUseCaseTest" time="0.004"/>
+  <testcase name="buildHabitDetailStats computes heatmap intensity levels and study totals" classname="com.morphic.habittracker.domain.usecase.BuildStatsAndTodayUseCaseTest" time="0.001"/>
+  <testcase name="dst spring forward and fall back dates do not shift calendar epochDay streaks" classname="com.morphic.habittracker.domain.usecase.BuildStatsAndTodayUseCaseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

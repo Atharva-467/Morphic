@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.ui.screens.today.TodayViewModelTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:56.133Z" hostname="mera-computer" time="0.017">
+  <properties/>
+  <testcase name="toggling check habit and logging timed habit updates uiState reactively" classname="com.morphic.habittracker.ui.screens.today.TodayViewModelTest" time="0.017"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

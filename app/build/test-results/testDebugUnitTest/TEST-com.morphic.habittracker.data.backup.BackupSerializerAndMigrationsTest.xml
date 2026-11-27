@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:55.815Z" hostname="mera-computer" time="0.081">
+  <properties/>
+  <testcase name="json export and import round trip preserves habits, completions, reminders, and settings" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.062"/>
+  <testcase name="rejects corrupt or truncated json" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.001"/>
+  <testcase name="migrations returns v1 object unchanged and rejects schemaVersion below 1" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.001"/>
+  <testcase name="rejects unknown future schema version cleanly" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.002"/>
+  <testcase name="csv export escapes commas and quotes properly" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.007"/>
+  <testcase name="rejects invalid habit fields inside payload" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.005"/>
+  <testcase name="rejects empty backup file" classname="com.morphic.habittracker.data.backup.BackupSerializerAndMigrationsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

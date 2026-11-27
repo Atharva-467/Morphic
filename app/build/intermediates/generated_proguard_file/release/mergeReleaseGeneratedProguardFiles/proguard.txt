@@ -1,0 +1,16 @@
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.MainViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.MainViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.detail.HabitDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.detail.HabitDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.editor.HabitEditorViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.editor.HabitEditorViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.settings.BatteryHelpViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.settings.BatteryHelpViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.settings.SettingsViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.settings.SettingsViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.stats.StatsViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.stats.StatsViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.timer.StudyTimerViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.timer.StudyTimerViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.today.TodayViewModel
+-keep,allowobfuscation,allowshrinking class com.morphic.habittracker.ui.screens.today.TodayViewModel

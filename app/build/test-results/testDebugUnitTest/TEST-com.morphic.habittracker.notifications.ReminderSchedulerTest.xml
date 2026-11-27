@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.notifications.ReminderSchedulerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:56.063Z" hostname="mera-computer" time="0.001">
+  <properties/>
+  <testcase name="request codes are deterministic and distinct between main and snooze alarms" classname="com.morphic.habittracker.notifications.ReminderSchedulerTest" time="0.001"/>
+  <testcase name="next trigger schedules same day when reminder time is still in the future" classname="com.morphic.habittracker.notifications.ReminderSchedulerTest" time="0.0"/>
+  <testcase name="next trigger advances to tomorrow when reminder time equals or precedes now" classname="com.morphic.habittracker.notifications.ReminderSchedulerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

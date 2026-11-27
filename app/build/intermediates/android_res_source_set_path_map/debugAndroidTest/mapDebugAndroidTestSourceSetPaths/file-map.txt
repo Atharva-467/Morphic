@@ -1,0 +1,5 @@
+com.morphic.habittracker.test.app-updated_navigation_xml-0 /home/atharvac/Projects/gdg/app/build/generated/updated_navigation_xml/debugAndroidTest
+com.morphic.habittracker.test.app-packageDebugAndroidTestResources-1 /home/atharvac/Projects/gdg/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/merged.dir
+com.morphic.habittracker.test.app-packageDebugAndroidTestResources-2 /home/atharvac/Projects/gdg/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/stripped.dir
+com.morphic.habittracker.test.app-debugAndroidTest-3 /home/atharvac/Projects/gdg/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
+gradleHome-0 /home/atharvac/.gradle

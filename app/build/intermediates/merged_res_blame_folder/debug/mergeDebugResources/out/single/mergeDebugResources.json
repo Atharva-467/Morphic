@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "/home/atharvac/.gradle/daemon/9.6.0/com.morphic.habittracker.app-debug-58:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/atharvac/.gradle/daemon/9.6.0/com.morphic.habittracker.app-main-60:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.morphic.habittracker.app-debug-58:/xml_backup_rules.xml.flat",
+        "source": "com.morphic.habittracker.app-main-60:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/atharvac/.gradle/daemon/9.6.0/com.morphic.habittracker.app-debug-58:/drawable_ic_notification_morphic.xml.flat",
+        "source": "/home/atharvac/.gradle/daemon/9.6.0/com.morphic.habittracker.app-main-60:/drawable/ic_notification_morphic.xml"
+    },
+    {
+        "merged": "com.morphic.habittracker.app-debug-58:/xml_data_extraction_rules.xml.flat",
+        "source": "com.morphic.habittracker.app-main-60:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/home/atharvac/.gradle/daemon/9.6.0/com.morphic.habittracker.app-debug-58:/xml_backup_rules.xml.flat",
+        "source": "/home/atharvac/.gradle/daemon/9.6.0/com.morphic.habittracker.app-main-60:/xml/backup_rules.xml"
+    }
+]

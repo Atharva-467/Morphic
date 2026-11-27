@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.core.time.LogicalDateCalculatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:55.796Z" hostname="mera-computer" time="0.014">
+  <properties/>
+  <testcase name="before rollover hour counts toward previous logical date" classname="com.morphic.habittracker.core.time.LogicalDateCalculatorTest" time="0.007"/>
+  <testcase name="exactly at rollover hour advances to current calendar date" classname="com.morphic.habittracker.core.time.LogicalDateCalculatorTest" time="0.0"/>
+  <testcase name="rejects negative rollover hour" classname="com.morphic.habittracker.core.time.LogicalDateCalculatorTest" time="0.002"/>
+  <testcase name="midnight rollover returns calendar date at any hour" classname="com.morphic.habittracker.core.time.LogicalDateCalculatorTest" time="0.0"/>
+  <testcase name="rejects rollover hour above six" classname="com.morphic.habittracker.core.time.LogicalDateCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

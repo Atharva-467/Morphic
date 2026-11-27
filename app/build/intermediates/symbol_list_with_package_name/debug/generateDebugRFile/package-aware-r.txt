@@ -1,0 +1,9 @@
+com.morphic.habittracker
+drawable ic_notification_morphic
+string app_name
+string nav_settings
+string nav_stats
+string nav_today
+style Theme_Morphic
+xml backup_rules
+xml data_extraction_rules

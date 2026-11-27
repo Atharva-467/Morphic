@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.4.1" type="conditional_incidents">
+
+    <incident
+        id="NotificationPermission"
+        severity="error"
+        message="When targeting Android 13 or higher, posting a permission requires holding the `POST_NOTIFICATIONS` permission">
+        <fix-data missing="android.permission.POST_NOTIFICATIONS"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/data/backup/BackupReminderWorker.kt"
+            line="78"
+            column="9"
+            startOffset="3324"
+            endLine="78"
+            endColumn="61"
+            endOffset="3376"/>
+    </incident>
+
+    <incident
+        id="NotificationPermission"
+        severity="error"
+        message="When targeting Android 13 or higher, posting a permission requires holding the `POST_NOTIFICATIONS` permission">
+        <fix-data missing="android.permission.POST_NOTIFICATIONS"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+            line="101"
+            column="9"
+            startOffset="4235"
+            endLine="101"
+            endColumn="65"
+            endOffset="4291"/>
+    </incident>
+
+    <incident
+        id="NotificationPermission"
+        severity="error"
+        message="When targeting Android 13 or higher, posting a permission requires holding the `POST_NOTIFICATIONS` permission">
+        <fix-data missing="android.permission.POST_NOTIFICATIONS"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/notifications/NotificationHelper.kt"
+            line="126"
+            column="9"
+            startOffset="5294"
+            endLine="126"
+            endColumn="71"
+            endOffset="5356"/>
+    </incident>
+
+    <incident
+        id="NotificationPermission"
+        severity="error"
+        message="When targeting Android 13 or higher, posting a permission requires holding the `POST_NOTIFICATIONS` permission">
+        <fix-data missing="android.permission.POST_NOTIFICATIONS"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/morphic/habittracker/timer/StudyTimerService.kt"
+            line="128"
+            column="9"
+            startOffset="4030"
+            endLine="128"
+            endColumn="85"
+            endOffset="4106"/>
+    </incident>
+
+</incidents>

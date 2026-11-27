@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:56.057Z" hostname="mera-computer" time="0.005">
+  <properties/>
+  <testcase name="editing or deleting historical completion dynamically recalculates current and longest streak" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.002"/>
+  <testcase name="timed habit requires meeting or exceeding dailyGoalMinutes" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.0"/>
+  <testcase name="today incomplete keeps streak alive while yesterday missed resets current streak to zero" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.001"/>
+  <testcase name="extensible StreakPolicy allows configuring grace day without rewriting engine" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.0"/>
+  <testcase name="weekly target streaks respect Monday vs Sunday week boundaries across year transition" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.0"/>
+  <testcase name="skipped non-scheduled weekend days do not break MWF weekday streak" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.0"/>
+  <testcase name="backfilled historical completion bridges two separate streaks" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.001"/>
+  <testcase name="completions logged earlier than createdAtEpochDay are included in streaks" classname="com.morphic.habittracker.domain.usecase.ComputeStreakUseCaseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

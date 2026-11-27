@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morphic.habittracker.ui.screens.stats.StatsViewModelTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-27T19:11:56.078Z" hostname="mera-computer" time="0.054">
+  <properties/>
+  <testcase name="filtering by habit and switching bar chart range updates StatsUiState" classname="com.morphic.habittracker.ui.screens.stats.StatsViewModelTest" time="0.054"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

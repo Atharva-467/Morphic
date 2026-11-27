@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.morphic.habittracker.app-release-57:/xml_data_extraction_rules.xml.flat",
+        "source": "com.morphic.habittracker.app-main-58:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.morphic.habittracker.app-release-57:/drawable_ic_notification_morphic.xml.flat",
+        "source": "com.morphic.habittracker.app-main-58:/drawable/ic_notification_morphic.xml"
+    },
+    {
+        "merged": "com.morphic.habittracker.app-release-57:/xml_backup_rules.xml.flat",
+        "source": "com.morphic.habittracker.app-main-58:/xml/backup_rules.xml"
+    }
+]

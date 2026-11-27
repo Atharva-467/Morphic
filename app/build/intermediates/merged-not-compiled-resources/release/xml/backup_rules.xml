@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude raw Room SQLite + WAL/SHM files, local snapshots, and alarm prefs to prevent restore corruption. -->
+    <exclude domain="database" path="morphic_database" />
+    <exclude domain="database" path="morphic_database-wal" />
+    <exclude domain="database" path="morphic_database-shm" />
+    <exclude domain="file" path="snapshots/" />
+    <exclude domain="sharedpref" path="morphic_scheduled_reminders.xml" />
+</full-backup-content>
